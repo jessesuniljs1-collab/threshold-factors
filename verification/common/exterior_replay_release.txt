@@ -1,0 +1,73 @@
+Release replay of the exact optima B_s, 6 <= s <= 70, from this package (December 2026).
+Command per degree (in folder 09, 10 or 11): python <driver> --exterior s
+Python 3.13.5, sympy 1.14.0, python-flint 0.9.0; Windows x86-64; six parallel processes.
+Columns: s, B_s (30 decimals), regenerated exterior rows, archived rows, wall time in seconds.
+
+  6 12.762396847480515943877356084766 PASS local proof and exterior cover   16 rows; archived   16; 2 s
+  7 15.000000000000000000000000000000 PASS local proof and exterior cover   16 rows; archived   16; 2 s
+  8 17.671555710465908430481982164166 PASS local proof and exterior cover   20 rows; archived   20; 1 s
+  9 20.598937731349302631837730502654 PASS local proof and exterior cover   20 rows; archived   20; 2 s
+ 10 23.365049933943309602860013910295 PASS local proof and exterior cover   24 rows; archived   24; 1 s
+ 11 26.538882655378827596738142499823 PASS local proof and exterior cover   25 rows; archived   25; 2 s
+ 12 29.762643901151346658102203210591 PASS local proof and exterior cover   25 rows; archived   25; 2 s
+ 13 32.784398319338058343235333504809 PASS local proof and exterior cover   30 rows; archived   30; 4 s
+ 14 36.521553790743517449919450612452 PASS local proof and exterior cover   32 rows; archived   32; 2 s
+ 15 39.838986635941912315396418997993 PASS local proof and exterior cover   37 rows; archived   37; 2 s
+ 16 43.516031896556044402222526404915 PASS local proof and exterior cover   51 rows; archived   51; 4 s
+ 17 48.167945132947159991933430650256 PASS local proof and exterior cover   47 rows; archived   47; 15 s
+ 18 52.499061670138807857337337607639 PASS local proof and exterior cover   46 rows; archived   46; 14 s
+ 19 57.351136592530364867485507468588 PASS local proof and exterior cover   68 rows; archived   68; 4 s
+ 20 62.270374675261935456816937317505 PASS local proof and exterior cover   43 rows; archived   43; 3 s
+ 21 67.324509602821804189893168458189 PASS local proof and exterior cover   46 rows; archived   46; 3 s
+ 22 72.697499728429917332879496781166 PASS local proof and exterior cover   50 rows; archived   50; 2 s
+ 23 77.731870847154547114640790883855 PASS local proof and exterior cover   66 rows; archived   66; 5 s
+ 24 83.466210243083451055730711888928 PASS local proof and exterior cover   62 rows; archived   62; 3 s
+ 25 88.722919633233947233378708257262 PASS local proof and exterior cover   60 rows; archived   60; 5 s
+ 26 94.592556074633107535337857058689 PASS local proof and exterior cover   76 rows; archived   76; 7 s
+ 27 100.615703334753328334844359361453 PASS local proof and exterior cover   85 rows; archived   85; 9 s
+ 28 107.166978286559840782906699316336 PASS local proof and exterior cover   82 rows; archived   82; 9 s
+ 29 114.180939989498923862268989179850 PASS local proof and exterior cover   63 rows; archived   63; 6 s
+ 30 121.098225090372740999878845286773 PASS local proof and exterior cover   70 rows; archived   70; 12 s
+ 31 128.194225613159856795112208946167 PASS local proof and exterior cover   71 rows; archived   71; 13 s
+ 32 135.523207216113186667721012980913 PASS local proof and exterior cover   73 rows; archived   73; 14 s
+ 33 142.800245365657204975226879970483 PASS local proof and exterior cover   74 rows; archived   74; 15 s
+ 34 150.451825702124599150022367916633 PASS local proof and exterior cover  160 rows; archived  160; 26 s
+ 35 157.866068831465639742460056838263 PASS local proof and exterior cover   94 rows; archived   94; 21 s
+ 36 165.928332793361553911310797072884 PASS local proof and exterior cover   84 rows; archived   84; 25 s
+ 37 173.537624168979320212075988187016 PASS local proof and exterior cover  105 rows; archived  105; 25 s
+ 38 181.928560856450605272441429494438 PASS local proof and exterior cover  124 rows; archived  124; 30 s
+ 39 190.899314045193985425042581752949 PASS local proof and exterior cover   93 rows; archived   93; 35 s
+ 40 199.944814103703884809052970075305 PASS local proof and exterior cover   94 rows; archived   94; 40 s
+ 41 209.089133549293184284331853895680 PASS local proof and exterior cover  108 rows; archived  108; 35 s
+ 42 218.653296757589166855816244396433 PASS local proof and exterior cover   95 rows; archived   95; 38 s
+ 43 227.847094098017039578256444584976 PASS local proof and exterior cover  137 rows; archived  137; 45 s
+ 44 237.690626390546682767861559155256 PASS local proof and exterior cover  288 rows; archived  288; 83 s
+ 45 247.274213993036389745566228277503 PASS local proof and exterior cover  102 rows; archived  102; 30 s
+ 46 257.360907829072469621060418337489 PASS local proof and exterior cover  229 rows; archived  229; 70 s
+ 47 267.114327056051682856140142729450 PASS local proof and exterior cover  160 rows; archived  160; 44 s
+ 48 277.509045034236057946318136763721 PASS local proof and exterior cover  114 rows; archived  114; 69 s
+ 49 288.000092293227228251614521075598 PASS local proof and exterior cover  131 rows; archived  131; 80 s
+ 50 299.157302014737879965251652472427 PASS local proof and exterior cover  130 rows; archived  130; 87 s
+ 51 310.275865093713274173500128456810 PASS local proof and exterior cover  119 rows; archived  119; 92 s
+ 52 321.956017073957165134324936740050 PASS local proof and exterior cover  129 rows; archived  129; 96 s
+ 53 333.262587694913980541734065512718 PASS local proof and exterior cover  121 rows; archived  121; 113 s
+ 54 345.153854121124665752000700426474 PASS local proof and exterior cover  122 rows; archived  122; 127 s
+ 55 356.783445837581130635843971366507 PASS local proof and exterior cover  125 rows; archived  125; 75 s
+ 56 368.977959798016934071262402597843 PASS local proof and exterior cover  127 rows; archived  127; 148 s
+ 57 380.787204302891978000326319719080 PASS local proof and exterior cover  146 rows; archived  146; 73 s
+ 58 393.345227248716301018511378362935 PASS local proof and exterior cover  227 rows; archived  227; 227 s
+ 59 405.395086543113005765103078720276 PASS local proof and exterior cover  180 rows; archived  180; 132 s
+ 60 418.448436336915617233311122429338 PASS local proof and exterior cover  148 rows; archived  148; 201 s
+ 61 431.691148633986544701936410408226 PASS local proof and exterior cover  160 rows; archived  160; 248 s
+ 62 445.355697216979852481618717084828 PASS local proof and exterior cover  158 rows; archived  158; 230 s
+ 63 458.856405679699415346355491231344 PASS local proof and exterior cover  157 rows; archived  157; 158 s
+ 64 472.846955026984376936396839560083 PASS local proof and exterior cover  156 rows; archived  156; 296 s
+ 65 486.489893923199768200279877434225 PASS local proof and exterior cover  164 rows; archived  164; 315 s
+ 66 500.862008235583664546192668500592 PASS local proof and exterior cover  157 rows; archived  157; 183 s
+ 67 514.781733527140788503727016954632 PASS local proof and exterior cover  162 rows; archived  162; 342 s
+ 68 529.236347053896089690436182069278 PASS local proof and exterior cover  173 rows; archived  173; 370 s
+ 69 543.509528954342155138546911113023 PASS local proof and exterior cover  175 rows; archived  175; 413 s
+ 70 558.350834920156951630937891007857 PASS local proof and exterior cover  179 rows; archived  179; 240 s
+
+All 65 degrees PASS; every regenerated row count equals the archived count.
+Totals: s=6..18 389 rows; s=19..40 1743 rows; s=41..70 4579 rows.

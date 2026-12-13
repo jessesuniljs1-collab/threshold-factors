@@ -1,0 +1,38 @@
+{
+  "title": "Threshold factors of rational approximations to the exponential grow quadratically: code, certificates and Lean formalization",
+  "upload_type": "software",
+  "description": "<p>Code, certificate data and Lean 4/Mathlib formalization for the preprint “Threshold factors of rational approximations to the exponential grow quadratically” (doi:<a href=\"https://doi.org/10.5281/zenodo.25159358\">10.5281/zenodo.25159358</a>).</p><p><strong>Abstract of the paper.</strong> For type (s,s) approximations to the exponential of fixed order 2k or 2k+1, the optimal radius of absolute monotonicity (threshold factor) with real poles is asymptotic to s<sup>2</sup>/(π<sup>2</sup>γ<sup>*</sup><sub>2k</sub>), even with one repeated pole. The constant is a minimum-variance parameter for Gaussian moment matching under a Fourier cutoff. Allowing complex poles multiplies the leading term by π<sup>2</sup> through order 2201 [computer-assisted]. The consecutive lattice formula first fails at k = 118 [computer-assisted]. We give replacement stencils, determine the growth of the variational constant including its logarithmic correction, and give two-sided finite-budget bounds. At order two, a single repeated pole is optimal among all real poles in every degree. We certify the unique optima in degrees six through seventy [computer-assisted]. We also prove that the infimum of the squared coefficient of variation over matrix-exponential laws of order at most N is asymptotic to 1/N<sup>2</sup>. An auxiliary Lean formalization verifies the corresponding limit in a rational Laplace transform formulation [computer-assisted].</p><p><strong>Main results.</strong></p><ul><li>Order two: (1+√(1−v<sub>s</sub>))/(2v<sub>s</sub>) ≤ B<sub>s</sub> ≤ 2/v<sub>s</sub>, hence B<sub>s</sub>/s<sup>2</sup> → 1/π<sup>2</sup> for one repeated real pole [proven].</li><li>Every order p ∈ {2k, 2k+1}: lim B<sub>s,p</sub>/s<sup>2</sup> = lim D<sub>s,p</sub>/s<sup>2</sup> = 1/(π<sup>2</sup>γ<sup>*</sup><sub>2k</sub>) for real poles [proven].</li><li>Complex poles: lim A<sub>s</sub>/s<sup>2</sup> = 1 at order two [proven]; at higher orders the lattice bound L<sub>k</sub> = γ<sup>*</sup><sub>2k</sub> is certified for k ≤ 1100 [computer-assisted].</li><li>γ<sup>*</sup><sub>2k</sub> = v<sub>0</sub>k − ℓ log k + O(1) with v<sub>0</sub> = 0.73122823726003406647… and ℓ = 0.07945589727279712997… [proven; digits certified].</li><li>D<sub>s</sub> = B<sub>s</sub> for every s; exact optima B<sub>s</sub> for 6 ≤ s ≤ 70, e.g. B<sub>7</sub> = 15 [proven; computer-assisted].</li><li>Sharp measure bound |{t > 0 : χ<sub>X</sub>(t) ≠ 0}| ≥ π/σ for characteristic functions [proven; Lean].</li><li>Matrix-exponential laws of order at most N: N<sup>2</sup>v<sub>N</sub><sup>ME</sup> → 1 [proven]; Lean verifies the limit in a rational Laplace transform formulation [computer-assisted].</li></ul><p><strong>Contents.</strong> Paper (PDF and pdfLaTeX source); Lean 4/Mathlib formalization; verification scripts, certificate data and computation logs for every computer-assisted statement; documentation (README, VERIFICATION.md, REVISION_HISTORY.md, AI_CONTRIBUTIONS.md). Paper, documentation and data: CC BY 4.0. Code and Lean sources: MIT.</p><p>Developed with AI assistance (Claude, Codex, Google Gemini 4 Neon) under the author's direction; see AI_CONTRIBUTIONS.md. Preprint, not peer reviewed. Corrections are welcome.</p>",
+  "creators": [
+    {
+      "name": "Sunil, Jesse",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0004-9419-5159"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "absolute monotonicity",
+    "threshold factor",
+    "strong stability preserving Runge-Kutta methods",
+    "rational approximation of the exponential",
+    "matrix-exponential distributions",
+    "characteristic functions",
+    "computer-assisted proof",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25159358",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://jessesuniljs1-collab.github.io/threshold-factors/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Paper, documentation and data: CC BY 4.0. Code and Lean sources: MIT."
+}

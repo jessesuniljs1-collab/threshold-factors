@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper as below."
+title: "Threshold factors of rational approximations to the exponential grow quadratically: code, certificates and Lean formalization"
+type: software
+authors:
+  - family-names: Sunil
+    given-names: Jesse
+    orcid: "https://orcid.org/0009-0004-9419-5159"
+    affiliation: "Independent researcher"
+version: "1.0.0"
+date-released: "2026-12-14"
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/jessesuniljs1-collab/threshold-factors"
+url: "https://jessesuniljs1-collab.github.io/threshold-factors/"
+abstract: >-
+  For type (s,s) approximations to the exponential of fixed order 2k or 2k+1, the optimal radius of absolute monotonicity (threshold factor) with real poles is asymptotic to s²/(π²γ*₂ₖ), even with one repeated pole. The constant is a minimum-variance parameter for Gaussian moment matching under a Fourier cutoff. Allowing complex poles multiplies the leading term by π² through order 2201 [computer-assisted]. The consecutive lattice formula first fails at k = 118 [computer-assisted]. We give replacement stencils, determine the growth of the variational constant including its logarithmic correction, and give two-sided finite-budget bounds. At order two, a single repeated pole is optimal among all real poles in every degree. We certify the unique optima in degrees six through seventy [computer-assisted]. We also prove that the infimum of the squared coefficient of variation over matrix-exponential laws of order at most N is asymptotic to 1/N². An auxiliary Lean formalization verifies the corresponding limit in a rational Laplace transform formulation [computer-assisted].
+keywords:
+  - absolute monotonicity
+  - threshold factor
+  - strong stability preserving Runge-Kutta methods
+  - rational approximation of the exponential
+  - matrix-exponential distributions
+  - characteristic functions
+  - computer-assisted proof
+  - Lean 4
+preferred-citation:
+  type: article
+  title: "Threshold factors of rational approximations to the exponential grow quadratically"
+  authors:
+    - family-names: Sunil
+      given-names: Jesse
+      orcid: "https://orcid.org/0009-0004-9419-5159"
+  year: 2026
+  month: 12
+  status: preprint
+  doi: "10.5281/zenodo.25159358"
+  url: "https://jessesuniljs1-collab.github.io/threshold-factors/"

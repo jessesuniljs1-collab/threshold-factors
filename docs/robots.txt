@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jessesuniljs1-collab.github.io/threshold-factors/sitemap.xml

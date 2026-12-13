@@ -1,0 +1,25 @@
+== duality
+1001 [-32, -22, -16, -10, -4, -2, 4, 6, 12, 14, 16] 731951990928988838803882638 PASS 3.6s
+1053 [-32, -26, -16, -10, -8, -2, 4, 6, 8, 14, 16, 18] 769954595152357336217370879 PASS 5.5s
+1100 [-36, -26, -20, -14, -8, -2, 0, 6, 8, 14, 16, 18, 20] 803936056003887242231535515 PASS 4.6s
+== meixner
+20 2.06848 8 radius ball [60.53869181446821 +/- 3.07e-15] C ball [3.798828974759055 +/- 7.75e-17] at pole [0.6741045235027409 +/- 2.73e-17]
+37 3.38349 16 radius ball [170.7338217532771 +/- 2.86e-14] C ball [2.034050988784682 +/- 4.10e-17] at pole [0.7718708218683512 +/- 4.43e-17]
+60 6.29201 24 radius ball [416.5075003984930 +/- 1.21e-15] C ball [3.117071137754894 +/- 2.92e-16] at pole [0.8628636622250888 +/- 1.04e-17]
+== sos
+Jacobi parameter balls and weights certified.
+Gauge parameters (1.5, 0.2, 0.08, 350, 0.0001)
+All LDL pivots certified positive. Lower endpoints for S and L, in units of V: [5.50867434217e-66 +/- 2.88e-78] [1.06506772586e-63 +/- 4.87e-75]
+== transfers
+E2 - 2v endpoint balls [-0.0053871149247717895 +/- 5.59e-20] [0.0053142296501357384 +/- 6.14e-20]
+Eeo - v endpoint balls [0.3936713257924151862 +/- 3.05e-20] [0.3975278190138455956 +/- 3.41e-20]
+v - D_oe(mu_H) in 0.3956889790 0.3956889793 with J-1 signs [-1.1716355e-9 +/- 4.45e-17] [7.1661226e-10 +/- 2.58e-18]
+D_eo(mu_H) - v in 0.3956646751 0.3956646849 with J-1 signs [-5.7146256e-8 +/- 2.69e-16] [4.5306936e-9 +/- 1.01e-17]
+T - y^2 [0.9985276615041232176353624 +/- 6.11e-27]
+== bs audit-existing
+serialized 63 degrees 117 117 exterior rows 157
+serialized 62 degrees 161 322 exterior rows 158
+serialized 61 degrees 159 318 exterior rows 160
+serialized 64 degrees 167 334 exterior rows 156
+serialized 65 degrees 171 342 exterior rows 164
+exit-all done Sun Dec 13 18:06:52 IST 2026

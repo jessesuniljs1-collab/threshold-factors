@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threshold factors of rational approximations to the exponential grow quadratically — Jesse Sunil</title>
+<meta name="description" content="Threshold factors of rational approximations to the exponential grow like s² with sharp constants; exact optima through degree 70; a sharp measure bound for characteristic functions; the 1/N² variance limit for matrix-exponential laws. Preprint with Lean formalization, code and certificates.">
+<meta name="google-site-verification" content="iJL2TBzI3pjftJEKjD53MRRLV3V6BbL7iBRfNQqvKQs" />
+<link rel="canonical" href="https://jessesuniljs1-collab.github.io/threshold-factors/">
+
+<!-- Google Scholar (Highwire Press) metadata -->
+<meta name="citation_title" content="Threshold factors of rational approximations to the exponential grow quadratically">
+<meta name="citation_author" content="Sunil, Jesse">
+<meta name="citation_author_orcid" content="0009-0004-9419-5159">
+<meta name="citation_publication_date" content="2026/12/14">
+<meta name="citation_online_date" content="2026/12/14">
+<meta name="citation_language" content="en">
+<meta name="citation_pdf_url" content="https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf">
+<meta name="citation_abstract_html_url" content="https://jessesuniljs1-collab.github.io/threshold-factors/">
+<meta name="citation_fulltext_world_readable" content="">
+<meta name="citation_keywords" content="absolute monotonicity; threshold factor; strong stability preserving Runge-Kutta methods; rational approximation of the exponential; matrix-exponential distributions; characteristic functions; computer-assisted proof; Lean 4">
+<meta name="citation_doi" content="10.5281/zenodo.25159358">
+
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Threshold factors of rational approximations to the exponential grow quadratically">
+<meta property="og:description" content="Threshold factors of rational approximations to the exponential grow like s² with sharp constants; exact optima through degree 70; a sharp measure bound for characteristic functions; the 1/N² variance limit for matrix-exponential laws. Preprint with Lean formalization, code and certificates.">
+<meta property="og:url" content="https://jessesuniljs1-collab.github.io/threshold-factors/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Threshold factors of rational approximations to the exponential grow quadratically",
+  "name": "Threshold factors of rational approximations to the exponential grow quadratically",
+  "author": [{"@type": "Person", "name": "Jesse Sunil", "identifier": "https://orcid.org/0009-0004-9419-5159", "sameAs": "https://orcid.org/0009-0004-9419-5159"}],
+  "abstract": "For type (s,s) approximations to the exponential of fixed order 2k or 2k+1, the optimal radius of absolute monotonicity (threshold factor) with real poles is asymptotic to s²/(π²γ*₂ₖ), even with one repeated pole. The constant is a minimum-variance parameter for Gaussian moment matching under a Fourier cutoff. Allowing complex poles multiplies the leading term by π² through order 2201 [computer-assisted]. The consecutive lattice formula first fails at k = 118 [computer-assisted]. We give replacement stencils, determine the growth of the variational constant including its logarithmic correction, and give two-sided finite-budget bounds. At order two, a single repeated pole is optimal among all real poles in every degree. We certify the unique optima in degrees six through seventy [computer-assisted]. We also prove that the infimum of the squared coefficient of variation over matrix-exponential laws of order at most N is asymptotic to 1/N². An auxiliary Lean formalization verifies the corresponding limit in a rational Laplace transform formulation [computer-assisted].",
+  "datePublished": "2026-12-14",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "keywords": "absolute monotonicity, threshold factor, strong stability preserving Runge-Kutta methods, rational approximation of the exponential, matrix-exponential distributions, characteristic functions, computer-assisted proof, Lean 4",
+  "url": "https://jessesuniljs1-collab.github.io/threshold-factors/",
+  "identifier": "https://doi.org/10.5281/zenodo.25159358",
+  "sameAs": "https://doi.org/10.5281/zenodo.25159358",
+  "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf"},
+  "hasPart": {"@type": "SoftwareSourceCode", "name": "Verification scripts and Lean formalization", "codeRepository": "https://github.com/jessesuniljs1-collab/threshold-factors", "license": "https://opensource.org/licenses/MIT"}
+}
+</script>
+<style>
+  :root { --ink:#1c1c1c; --muted:#5b5b5b; --rule:#dcdcdc; --accent:#1f4e79; --bg:#fdfdfb; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font: 17px/1.6 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 22px 64px; }
+  h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 .4rem; font-weight: normal; }
+  h2 { font-size: 1.15rem; margin: 2.2rem 0 .6rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 600; letter-spacing:.01em; }
+  .byline { color: var(--muted); margin: 0 0 1.4rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .95rem; }
+  .byline a { color: var(--muted); }
+  .links { display:flex; flex-wrap:wrap; gap:10px; margin: 0 0 1.6rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:.95rem; }
+  .links a { text-decoration:none; color:#fff; background:var(--accent); padding:7px 14px; border-radius:4px; }
+  .links a.secondary { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  a { color: var(--accent); }
+  .abstract { border-left: 3px solid var(--accent); padding: 2px 0 2px 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: .93rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  th, td { text-align:left; vertical-align: top; padding: 7px 8px; border-bottom: 1px solid var(--rule); }
+  th { font-weight:600; }
+  .tag { white-space: nowrap; color: var(--muted); }
+  pre { background:#f2f2ee; padding: 12px 14px; overflow-x:auto; font-size:.85rem; line-height:1.45; border-radius:4px; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>Threshold factors of rational approximations to the exponential grow quadratically</h1>
+<p class="byline"><a href="https://orcid.org/0009-0004-9419-5159">Jesse Sunil</a> · Independent researcher · Preprint, December 2026 · not peer reviewed · doi:<a href="https://doi.org/10.5281/zenodo.25159358">10.5281/zenodo.25159358</a></p>
+
+<nav class="links" aria-label="Downloads">
+  <a href="threshold-factors.pdf">PDF</a>
+  <a class="secondary" href="https://github.com/jessesuniljs1-collab/threshold-factors">Code, data &amp; Lean proofs</a>
+  <a class="secondary" href="https://doi.org/10.5281/zenodo.25159358">Zenodo archive (DOI)</a>
+  </nav>
+
+<h2>Abstract</h2>
+<div class="abstract">
+<p>For type (s,s) approximations to the exponential of fixed order 2k or 2k+1, the optimal radius of absolute monotonicity (threshold factor) with real poles is asymptotic to s<sup>2</sup>/(π<sup>2</sup>γ<sup>*</sup><sub>2k</sub>), even with one repeated pole. The constant is a minimum-variance parameter for Gaussian moment matching under a Fourier cutoff. Allowing complex poles multiplies the leading term by π<sup>2</sup> through order 2201 [computer-assisted]. The consecutive lattice formula first fails at k = 118 [computer-assisted]. We give replacement stencils, determine the growth of the variational constant including its logarithmic correction, and give two-sided finite-budget bounds. At order two, a single repeated pole is optimal among all real poles in every degree. We certify the unique optima in degrees six through seventy [computer-assisted]. We also prove that the infimum of the squared coefficient of variation over matrix-exponential laws of order at most N is asymptotic to 1/N<sup>2</sup>. An auxiliary Lean formalization verifies the corresponding limit in a rational Laplace transform formulation [computer-assisted].</p>
+</div>
+
+<h2>Background</h2>
+<p>The threshold factor (radius of absolute monotonicity) of a rational approximation φ(z) ≈ e<sup>z</sup> is the largest
+step-size multiplier for which a one-step method with stability function φ preserves positivity, contractivity and
+monotonicity on linear problems; it bounds the strong-stability-preserving (SSP) coefficient of every Runge–Kutta method with
+that stability function. For polynomials of degree s the order-two optimum is s − 1. For rational functions of type (s,s) the
+conjectured optimum 2s was disproved, but the true growth remained open. This paper shows that the optimum grows
+quadratically in s and identifies the sharp constants.</p>
+
+<h2>Main results</h2>
+<table>
+<thead><tr><th>Result</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Order 2: B<sub>s</sub>/s² → 1/π² for a single repeated real pole, with explicit two-sided bounds</td><td class="tag">proven</td></tr>
+<tr><td>Every order 2k, 2k+1: B<sub>s,p</sub>/s² and D<sub>s,p</sub>/s² → 1/(π²γ*<sub>2k</sub>) (real poles)</td><td class="tag">proven</td></tr>
+<tr><td>Complex poles: A<sub>s</sub>/s² → 1 at order 2 (a factor π² over real poles); sharp constants certified through order 2201</td><td class="tag">proven / computer-assisted</td></tr>
+<tr><td>γ*<sub>2k</sub> = v₀k − ℓ log k + O(1), v₀ = 0.73122823726003406647…, ℓ = 0.07945589727279712997…</td><td class="tag">proven (digits certified)</td></tr>
+<tr><td>The consecutive lattice formula is exact for k ≤ 117 and fails at k = 118</td><td class="tag">computer-assisted</td></tr>
+<tr><td>D<sub>s</sub> = B<sub>s</sub> for every s; exact optima B<sub>s</sub> for 6 ≤ s ≤ 70 (e.g. B<sub>7</sub> = 15)</td><td class="tag">proven / computer-assisted</td></tr>
+<tr><td>|{t &gt; 0 : χ<sub>X</sub>(t) ≠ 0}| ≥ π/σ for every real random variable with standard deviation σ (sharp)</td><td class="tag">proven; Lean</td></tr>
+<tr><td>Matrix-exponential laws of order at most N: N²v<sub>N</sub><sup>ME</sup> → 1 (infimum of the squared coefficient of variation)</td><td class="tag">proven / computer-assisted (Lean)</td></tr>
+<tr><td>Parity constant of the O(1) term: 2ℓ g<sub>E</sub>(iy₀, 0) = 0.39567055743508544…</td><td class="tag">conjecture</td></tr>
+</tbody>
+</table>
+
+<h2>Methods in brief</h2>
+<ul>
+<li><strong>Integer laws.</strong> Absolute monotonicity with order p is equivalent to φ(r(w−1)) being the generating function of an integer law with factorial moments r<sup>j</sup>, j ≤ p; the threshold factor becomes a moment-matching problem.</li>
+<li><strong>Fourier cutoff and lattice tests.</strong> Rescaling gives Gaussian moment matching by laws with characteristic function supported in [−π, π]; the optimum γ*<sub>2k</sub> is bracketed by lattice-polynomial tests, certified exactly through k = 1100.</li>
+<li><strong>Nonzero frequencies.</strong> A sharp lower bound on the measure of {t &gt; 0 : χ<sub>X</sub>(t) ≠ 0} controls complex poles and yields the matrix-exponential limit.</li>
+<li><strong>Equilibrium asymptotics.</strong> A constrained logarithmic-energy problem gives the growth of γ*<sub>2k</sub>, including the log k term.</li>
+<li><strong>Exact certification.</strong> Minimal polynomials, isolating intervals and exterior exclusion certify the optima B<sub>s</sub> for s ≤ 70.</li>
+</ul>
+
+<h2>Reproducibility</h2>
+<p>The companion repository contains verification scripts, certificate data and selected computation logs. The measure bound and the
+variance limit for laws with rational Laplace transform are formalized in Lean 4 with Mathlib (standard axioms only). See the
+<a href="https://github.com/jessesuniljs1-collab/threshold-factors">repository</a> and its
+<a href="https://github.com/jessesuniljs1-collab/threshold-factors/blob/main/VERIFICATION.md">verification map</a>.
+Corrections are welcome — please <a href="https://github.com/jessesuniljs1-collab/threshold-factors/issues">open an issue</a>.</p>
+
+<h2>Use of AI</h2>
+<p>This work was done with three AI systems — Claude (Anthropic, Claude Opus 5.5), Codex (OpenAI; GPT-6.3 Astra and GPT-6.2 Sol)
+and Google Gemini 4 Neon — under the author's direction; the author takes responsibility for it, and the AI systems are not
+authors. Details: <a href="https://github.com/jessesuniljs1-collab/threshold-factors/blob/main/AI_CONTRIBUTIONS.md">AI_CONTRIBUTIONS.md</a>.</p>
+
+<h2>Cite</h2>
+<pre>@misc{sunil2026threshold,
+  author = {Sunil, Jesse},
+  title  = {Threshold factors of rational approximations to the exponential grow quadratically},
+  year   = {2026},
+  note   = {Preprint},
+  doi    = {10.5281/zenodo.25159358},
+  url    = {https://jessesuniljs1-collab.github.io/threshold-factors/}
+}</pre>
+</article>
+<footer>
+Paper, documentation and data: CC BY 4.0. Code and Lean sources: MIT.
+</footer>
+</main>
+</body>
+</html>
