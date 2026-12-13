@@ -2,7 +2,7 @@
 
 **Jesse Sunil** · Independent researcher · [ORCID 0009-0004-9419-5159](https://orcid.org/0009-0004-9419-5159)
 **Paper:** [`paper/threshold-factors.pdf`](paper/threshold-factors.pdf) (pdfLaTeX source: [`paper/threshold-factors.tex`](paper/threshold-factors.tex)) ·
-**DOI:** [10.5281/zenodo.25159358](https://doi.org/10.5281/zenodo.25159358) · **Landing page:** https://jessesuniljs1-collab.github.io/threshold-factors/
+**Paper DOI:** [10.5281/zenodo.25159358](https://doi.org/10.5281/zenodo.25159358) · **Code archive DOI:** [10.5281/zenodo.25163836](https://doi.org/10.5281/zenodo.25163836) · **Landing page:** https://jessesuniljs1-collab.github.io/threshold-factors/
 Preprint (December 2026), not peer reviewed.
 
 ## Abstract

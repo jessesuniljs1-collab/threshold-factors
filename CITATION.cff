@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0004-9419-5159"
     affiliation: "Independent researcher"
 version: "1.0.0"
+doi: "10.5281/zenodo.25163836"
 date-released: "2026-12-14"
 license:
   - CC-BY-4.0
