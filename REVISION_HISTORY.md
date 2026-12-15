@@ -6,11 +6,11 @@ All dates are 2026 (IST). Versions before the public release were private workin
 |---|---|---|---|
 | draft | 12 Dec | 7 | Theorems A–D: explicit two-sided bounds and the sharp constant $1/\pi^2$ at order two; first certified table of $B_s$ |
 | v2 | 12 Dec | 14 | complex poles: $\lim A_s/s^2=1$ via the measure bound (Theorem F) and the matrix-exponential corollary |
-| v3 | 12 Dec | 19 | orders 4–9 (sharp constants $1/(\pi^2\gamma_{2k})$), certificates through order 25 |
-| v4 | 12 Dec | 28 | every order for real poles ($\gamma^*_{2k}$); failure of the central lattice formula at $k=118$; growth $\gamma_{2k}\sim\alpha k$; explicit finite-$N$ bounds; exact $B_s$ for $s\le18$ |
+| v3 | 12 Dec | 19 | orders 4–9 (sharp constants $`1/(\pi^2\gamma_{2k})`$), certificates through order 25 |
+| v4 | 12 Dec | 28 | every order for real poles ($`\gamma^*_{2k}`$); failure of the central lattice formula at $`k=118`$; growth $`\gamma_{2k}\sim\alpha k`$; explicit finite-$`N`$ bounds; exact $B_s$ for $s\le18$ |
 | v5 | 13 Dec | 32 | $L_k=\gamma^*_{2k}$ for $k\le610$; explicit gap $8\log k$; $v_0$ to 55 digits and the $\ell\log k$ term; $D_s=B_s$; exact $B_s$ for $s\le40$; Lean formalization of Theorem F |
-| v6 | 13 Dec | 36 | $L_k=\gamma^*_{2k}$ for $k\le1100$; finite-$N$ rate $O(N^{-2/3})$; exact $B_s$ for $s\le60$; Lean liminf; corrected status tags; private file references removed |
-| v7 | 13 Dec | 38 | exact $B_s$ through $s=70$ with active-set tables; centred $O(1)$ conjecture and balayage lemma; Jacobi scaling remark; finite-$N$ harmonic table; full Lean limit; $k=11$ table typo fixed |
+| v6 | 13 Dec | 36 | $L_k=\gamma^*_{2k}$ for $k\le1100$; finite-$`N`$ rate $O(N^{-2/3})$; exact $B_s$ for $s\le60$; Lean liminf; corrected status tags; private file references removed |
+| v7 | 13 Dec | 38 | exact $B_s$ through $s=70$ with active-set tables; centred $O(1)$ conjecture and balayage lemma; Jacobi scaling remark; finite-$`N`$ harmonic table; full Lean limit; $k=11$ table typo fixed |
 | v8 | 13 Dec | 38 | response to an independent referee report: split status of Theorem E ($v\le k$ is computer-assisted for $5\le k\le400$), explicit-gap tail re-tagged as a proof sketch with numerically checked constants, other status tags, notation clashes, Proposition for the decision procedure, five references added or updated |
 | 1.0 (release) | 14 Dec | 40 | author block, AI-use and availability statements; fixes from the final independent reviews (listed below) |
 

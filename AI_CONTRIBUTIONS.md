@@ -33,7 +33,7 @@ certificate or verifier and comparing outputs.
 | Thm D: SDIRK realization | Codex (round 2) | Claude audit |
 | Thm E, real poles, all orders: $\lim B_{s,p}/s^2=\lim D_{s,p}/s^2=1/(\pi^2\gamma^*_{2k})$ | Codex (rounds 6A, 7A, 8A) | Claude audit; independent SDP/profile checks (Claude); Gemini review |
 | Thm E, complex poles: $L_k=\gamma^*_{2k}$ certified for $k\le1100$ | Codex exact verifiers (rounds 7A–11A, 12P); stencil predictions for $k=1001..1100$ by Gemini | Claude replays (e.g. $k\le60$, 600–610, 722, 932, 960, 1000, 1001, 1053, 1100: identical) |
-| $v<4k/5$; explicit gap $v-L\le8\log k$; decision procedure | Codex (rounds 9A, 10A) | Claude audit of the explicit constants |
+| $v\lt4k/5$; explicit gap $v-L\le8\log k$; decision procedure | Codex (rounds 9A, 10A) | Claude audit of the explicit constants |
 | Failure of the consecutive lattice formula at $k=118$; repaired stencils | Codex (round 8A) | 900-digit confirmation; Claude replay |
 | Thm F: measure bound $\pi/\sigma$ | Codex (round 6B) | Claude audit; Gemini review; fully formalized in Lean (Codex 10E, built and axiom-checked by Claude) |
 | Cor. 1.1: $N^2v_N^{\mathrm{ME}}\to1$ | Codex (6B) + Battagliola–Peralta construction | Claude audit; Lean: liminf (Codex 11E), limsup and full limit (Codex 12L, blueprint by Gemini G12i), non-emptiness witness and rescaling (Claude) |
@@ -50,7 +50,7 @@ certificate or verifier and comparing outputs.
 | Parity of the $O(1)$ term in $[0.392,0.400]$ (restricted family) | Codex (11B, Arb) | Claude Arb replay (identical); Gemini review |
 | Conjectured constant $2\ell g_E(iy_0,0)$ and the balayage identity | Gemini (G12n, G12b) | Claude replay of the constant (25 digits) and data fits; stated as a conjecture |
 | Finite budgets: Prop. H, $d\le n+F(d)$, $d\le n+\tfrac12+67d^{1/3}$, tables | Prop. H by Claude (also formalized in Lean); explicit bounds and tables by Codex (8C, 10C, 11C) and Gemini (an early explicit bound) | Claude audits; Gemini reviews (found and corrected a factor-3 error in an earlier constant) |
-| Finite-$N$ optima $N\le8$ and harmonic tables | Gemini (G12k, G13c) | Claude replay of harmonic values (odd N from 3 to 11 in double precision, N = 21 at 50 digits); global optimality for $N=4..8$ is numerical |
+| Finite-$`N`$ optima $N\le8$ and harmonic tables | Gemini (G12k, G13c) | Claude replay of harmonic values (odd N from 3 to 11 in double precision, N = 21 at 50 digits); global optimality for $N=4..8$ is numerical |
 | Gauss–Meixner lower-bound witnesses | Gemini (G12d; corrected in G12r) | Codex 12P Arb certification; Claude replay |
 | Novelty / prior-art searches | Codex (gate audit of arXiv listings), Claude (web, Google Scholar, Crossref, arXiv), Gemini (several sweeps) | Bibliography checked against publisher, DOI or arXiv records where available |
 
@@ -72,14 +72,14 @@ Claude rebuilt the whole project and ran the axiom audit (`Audit.lean`): every l
 | Version | Prepared by |
 |---|---|
 | v1–v6 | drafted by Codex (rounds 7B, 7C, 9M, 11M, 12M) from the audited proof files; Claude read-throughs and grep audits |
-| v7 | edit lists by Gemini (G13g, G13h) applied after Claude's audit, plus Claude's additions (exact-$B_s$ tables, fixes) |
+| v7 | edit lists by Gemini (G13g, G13h) applied after Claude's audit, plus Claude's additions (exact-$`B_s`$ tables, fixes) |
 | v8 | referee report by Gemini (G13f); decisions on each point by Claude; edit lists by Gemini (G13j, G13k, G13l), 7 of 41 edits adjusted by Claude after audit |
 | release | front matter, AI statement and availability statement by Claude; final independent reviews by Codex and Gemini, with Codex's fixes audited and merged by Claude (see `REVISION_HISTORY.md`) |
 
 ## Errors found during the project (selection)
 
 Recording these is part of the evidence that the checks were real:
-- a factor-3 error in an explicit finite-$N$ constant (found by Gemini, confirmed by Claude, corrected);
+- a factor-3 error in an explicit finite-$`N`$ constant (found by Gemini, confirmed by Claude, corrected);
 - a false lemma in a proposed explicit $O(1)$ bound (found by Gemini's audit, counterexample confirmed by Claude; the claim
   was dropped);
 - a false "negative-lobe" lemma for Gauss–Meixner duals (found by Gemini; dropped);
