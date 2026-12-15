@@ -35,6 +35,14 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0004-9419-5159"
   year: 2026
   month: 12
+  version: "1"
   status: preprint
   doi: "10.5281/zenodo.25159358"
   url: "https://jessesuniljs1-collab.github.io/threshold-factors/"
+  identifiers:
+    - type: doi
+      value: "10.5281/zenodo.25159358"
+      description: "Zenodo preprint record"
+    - type: other
+      value: "hexagon:2612.01797"
+      description: "Hexagon preprint record (https://hexagonmath.org/2612.01797v1)"

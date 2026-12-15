@@ -1,9 +1,16 @@
 # Threshold factors of rational approximations to the exponential grow quadratically
 
 **Jesse Sunil** · Independent researcher · [ORCID 0009-0004-9419-5159](https://orcid.org/0009-0004-9419-5159)
-**Paper:** [`paper/threshold-factors.pdf`](paper/threshold-factors.pdf) (pdfLaTeX source: [`paper/threshold-factors.tex`](paper/threshold-factors.tex)) ·
-**Paper DOI:** [10.5281/zenodo.25159358](https://doi.org/10.5281/zenodo.25159358) · **Code archive DOI:** [10.5281/zenodo.25163836](https://doi.org/10.5281/zenodo.25163836) · **Landing page:** https://jessesuniljs1-collab.github.io/threshold-factors/
-Preprint (December 2026), not peer reviewed.
+
+Preprint, version 1, 14 December 2026. Not peer reviewed.
+
+| | |
+|---|---|
+| **Paper** | [PDF](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf) (40 pages) · [`paper/threshold-factors.pdf`](paper/threshold-factors.pdf) · [LaTeX source](paper/threshold-factors.tex) |
+| **Landing page** | <https://jessesuniljs1-collab.github.io/threshold-factors/> |
+| **Paper DOI** | [10.5281/zenodo.25159358](https://doi.org/10.5281/zenodo.25159358) (Zenodo, preprint) |
+| **Code archive DOI** | [10.5281/zenodo.25163836](https://doi.org/10.5281/zenodo.25163836) (Zenodo, software: this repository, release [v1.0.0](https://github.com/jessesuniljs1-collab/threshold-factors/releases/tag/v1.0.0)) |
+| **Hexagon** | [hexagon:2612.01797](https://hexagonmath.org/2612.01797v1) |
 
 ## Abstract
 
@@ -71,11 +78,21 @@ arithmetic or Lean kernel checking; **[numerical]** floating-point evidence; **[
 | [`VERIFICATION.md`](VERIFICATION.md) | Map from each computer-assisted statement in the paper to its scripts, data and independent re-runs |
 | [`REVISION_HISTORY.md`](REVISION_HISTORY.md) | Manuscript versions and the main corrections between them |
 | [`AI_CONTRIBUTIONS.md`](AI_CONTRIBUTIONS.md) | Contributions and independent checks, result by result |
-| `docs/` | Landing page (GitHub Pages) |
 
 ## Reproducing the checks
 
-Python 3.11+ with the packages in [`verification/requirements.txt`](verification/requirements.txt)
+Quick start (each check takes a few seconds):
+
+```sh
+git clone https://github.com/jessesuniljs1-collab/threshold-factors.git
+cd threshold-factors/verification
+python -m pip install -r requirements.txt
+(cd 02_k118_failure_and_stencils && python r8a_independent.py)            # first failure of the lattice formula: 118 ... PASS
+(cd 09_exact_Bs_6_18 && python r8d_exact.py --exterior 6 7 8)             # exact optima, e.g. B_7 = 15: PASS
+(cd 13_obstruction_and_counterexamples && python check_12s_obstruction.py) # six-node obstruction: det M_S(23/91) = -98719/23296
+```
+
+Requirements: Python 3.11+ with the packages in [`verification/requirements.txt`](verification/requirements.txt)
 (`python-flint` for Arb ball arithmetic and exact rationals, `mpmath`, `numpy`, `scipy`, `sympy`).
 See [`VERIFICATION.md`](VERIFICATION.md) for the command for each statement and the expected output.
 Some certificate runs take hours; each directory lists a quick spot check.
@@ -103,9 +120,26 @@ trust anyone. **Corrections are welcome** — please open an issue.
 
 ## Citation
 
-Jesse Sunil, *Threshold factors of rational approximations to the exponential grow quadratically*, preprint (2026),
-doi:[10.5281/zenodo.25159358](https://doi.org/10.5281/zenodo.25159358). See also [`CITATION.cff`](CITATION.cff).
+Please cite the paper:
+
+> Jesse Sunil, *Threshold factors of rational approximations to the exponential grow quadratically*, preprint, version 1 (2026), doi:[10.5281/zenodo.25159358](https://doi.org/10.5281/zenodo.25159358).
+
+```bibtex
+@misc{sunil2026threshold,
+  author = {Sunil, Jesse},
+  title  = {Threshold factors of rational approximations to the exponential grow quadratically},
+  year   = {2026},
+  note   = {Preprint, version 1},
+  doi    = {10.5281/zenodo.25159358},
+  url    = {https://jessesuniljs1-collab.github.io/threshold-factors/}
+}
+```
+
+To cite the code, certificates or Lean files themselves, use the archive DOI
+[10.5281/zenodo.25163836](https://doi.org/10.5281/zenodo.25163836). The paper and the code archive are two separate Zenodo records, linked to
+each other. Machine-readable metadata: [`CITATION.cff`](CITATION.cff).
 
 ## License
 
-Paper, documentation and data: [CC BY 4.0](LICENSE-CC-BY-4.0.md). Code (Python scripts and Lean sources): [MIT](LICENSE).
+Code (the scripts in `verification/` and the Lean sources in `lean/`): [MIT](LICENSE).
+Paper, documentation and data: [CC BY 4.0](LICENSE-CC-BY-4.0.md).

@@ -12,7 +12,7 @@ All dates are 2026 (IST). Versions before the public release were private workin
 | v6 | 13 Dec | 36 | $L_k=\gamma^*_{2k}$ for $k\le1100$; finite-$N$ rate $O(N^{-2/3})$; exact $B_s$ for $s\le60$; Lean liminf; corrected status tags; private file references removed |
 | v7 | 13 Dec | 38 | exact $B_s$ through $s=70$ with active-set tables; centred $O(1)$ conjecture and balayage lemma; Jacobi scaling remark; finite-$N$ harmonic table; full Lean limit; $k=11$ table typo fixed |
 | v8 | 13 Dec | 38 | response to an independent referee report: split status of Theorem E ($v\le k$ is computer-assisted for $5\le k\le400$), explicit-gap tail re-tagged as a proof sketch with numerically checked constants, other status tags, notation clashes, Proposition for the decision procedure, five references added or updated |
-| 1.0 (release) | Dec | 40 | author block, AI-use and availability statements; fixes from the final independent reviews (listed below) |
+| 1.0 (release) | 14 Dec | 40 | author block, AI-use and availability statements; fixes from the final independent reviews (listed below) |
 
 ## Fixes from the final independent reviews
 
