@@ -8,7 +8,7 @@ Preprint, version 1, 14 December 2026. Not peer reviewed.
 |---|---|
 | **Paper** | [PDF](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf) (40 pages) · [`paper/threshold-factors.pdf`](paper/threshold-factors.pdf) · [LaTeX source](paper/threshold-factors.tex) |
 | **Landing page** | <https://jessesuniljs1-collab.github.io/threshold-factors/> |
-| **Paper DOI** | [10.5281/zenodo.25159358](https://doi.org/10.5281/zenodo.25159358) (Zenodo, preprint) |
+| **Paper DOI** | [10.5281/zenodo.25159358](https://doi.org/10.5281/zenodo.25159358) (Zenodo, preprint, version 1) · [10.5281/zenodo.25159357](https://doi.org/10.5281/zenodo.25159357) (all versions) |
 | **Code archive DOI** | [10.5281/zenodo.25163836](https://doi.org/10.5281/zenodo.25163836) (Zenodo, software: this repository, release [v1.0.0](https://github.com/jessesuniljs1-collab/threshold-factors/releases/tag/v1.0.0)) |
 | **Hexagon** | [hexagon:2612.01797](https://hexagonmath.org/2612.01797v1) |
 
@@ -64,7 +64,7 @@ arithmetic or Lean kernel checking; **[numerical]** numerical approximations or 
 | $`\gamma^*_{2k}=v_0k-\ell\log k+O(1)`$ with $v_0=0.73122823726003406647\ldots$ and $\ell=0.07945589727279712997\ldots$ | proven; digits certified | [Sec. 12.2](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf#page=15) |
 | The consecutive lattice formula for $`\gamma^*_{2k}`$ is exact for $k\le117$ and fails at $k=118$ | computer-assisted | [Thm E](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf#page=2), [Sec. 9](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf#page=9) |
 | $D_s=B_s$ for every $s$; exact optima $B_s$ for $6\le s\le 70$, e.g. $B_7=15$ | proven; computer-assisted | [Thm G](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf#page=3), [App. C](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf#page=27) |
-| Sharp measure bound $`\lvert\{t\gt0:\chi_X(t)\ne0\}\rvert\ge\pi/\sigma`$ for the characteristic function of every real random variable $X$ with finite standard deviation $\sigma\gt0$ | proven; Lean | [Thm F](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf#page=3) |
+| Sharp measure bound $`\lvert\{t\gt0:\chi_X(t)\ne0\}\rvert\ge\pi/\sigma`$ for the characteristic function of every real random variable $X$ with finite standard deviation $\sigma\gt0$ | proven; Lean verifies the inequality | [Thm F](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf#page=3) |
 | Matrix-exponential laws of order at most $N$: $`N^2v_N^{\mathrm{ME}}\to1`$ | proven; Lean verifies the limit in a rational Laplace transform formulation | [Cor. 1.1](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf#page=3), [App. G](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf#page=38) |
 | Explicit two-sided bounds for finite $N$, e.g. $`0.98670\le N^2v_N^{\mathrm{ME}}\le1.04286`$ at $N=10^6$ | proven; some smaller $N$ computer-assisted | [Sec. 14](https://jessesuniljs1-collab.github.io/threshold-factors/threshold-factors.pdf#page=20) |
 
@@ -169,10 +169,15 @@ Every theorem should depend only on `propext`, `Classical.choice` and `Quot.soun
 
 ## Use of AI
 
-This work was done with three AI systems: Claude (Anthropic, Claude Opus 5.5), Codex (OpenAI; GPT-6.3 Astra and GPT-6.2 Sol)
+This work was done by three AI systems: Claude (Anthropic, Claude Opus 5.5), Codex (OpenAI; GPT-6.3 Astra and GPT-6.2 Sol)
 and Google Gemini 4 Neon. The author set the goal, directed the work, approved publication and takes responsibility for it.
 The AI systems are not authors. The systems cross-checked selected results. Agreement between systems was never taken as
 evidence. Who found and who checked each result: [`AI_CONTRIBUTIONS.md`](AI_CONTRIBUTIONS.md).
+
+The text is primarily AI-generated. The author has read and understood the main statements, their status tags and the overall
+approach, but has not checked the detailed proofs, the certificate computations or the Lean code line by line. Those rest on the
+cross-checks, the exact certificates and the Lean kernel. The [Hexagon record](https://hexagonmath.org/2612.01797v1) declares
+this in full.
 
 Please check the proofs and the code: the scripts, certificate data and Lean files are public so that you do not have to
 trust anyone. **Corrections are welcome** — please [open an issue](https://github.com/jessesuniljs1-collab/threshold-factors/issues).
