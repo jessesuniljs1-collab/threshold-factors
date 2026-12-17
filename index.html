@@ -155,23 +155,23 @@
 <div class="text">
 <section id="abstract">
 <h2>Abstract</h2>
-<p>For type (s,s) approximations to the exponential of fixed order 2k or 2k+1, the optimal radius of absolute monotonicity (threshold factor) with real poles is asymptotic to s<sup>2</sup>/(π<sup>2</sup>γ<sup>*</sup><sub>2k</sub>), even with one repeated pole. The constant is a minimum-variance parameter for Gaussian moment matching under a Fourier cutoff. Allowing complex poles multiplies the leading term by π<sup>2</sup> through order 2201 [computer-assisted]. The consecutive lattice formula first fails at k = 118 [computer-assisted]. We give replacement stencils, determine the growth of the variational constant including its logarithmic correction, and give two-sided finite-budget bounds. At order two, a single repeated pole is optimal among all real poles in every degree. We certify the unique optima in degrees six through seventy [computer-assisted]. We also prove that the infimum of the squared coefficient of variation over matrix-exponential laws of order at most N is asymptotic to 1/N<sup>2</sup>. An auxiliary Lean formalization verifies the corresponding limit in a rational Laplace transform formulation [computer-assisted].</p>
+<p>For type (<i>s</i>,<i>s</i>) approximations to the exponential of fixed order 2<i>k</i> or 2<i>k</i>+1, the optimal radius of absolute monotonicity (threshold factor) with real poles is asymptotic to <i>s</i><sup>2</sup>/(π<sup>2</sup>γ<sup>*</sup><sub>2<i>k</i></sub>), even with one repeated pole. The constant is a minimum-variance parameter for Gaussian moment matching under a Fourier cutoff. Allowing complex poles multiplies the leading term by π<sup>2</sup> through order 2201 [computer-assisted]. The consecutive lattice formula first fails at <i>k</i> = 118 [computer-assisted]. We give replacement stencils, determine the growth of the variational constant including its logarithmic correction, and give two-sided finite-budget bounds. At order two, a single repeated pole is optimal among all real poles in every degree. We certify the unique optima in degrees six through seventy [computer-assisted]. We also prove that the infimum of the squared coefficient of variation over matrix-exponential laws of order at most <i>N</i> is asymptotic to 1/<i>N</i><sup>2</sup>. An auxiliary Lean formalization verifies the corresponding limit in a rational Laplace transform formulation [computer-assisted].</p>
 </section>
 
 <section id="background">
 <h2>Background</h2>
-<p>The threshold factor (radius of absolute monotonicity) <span class="m">R(φ)</span> of a rational approximation <span class="m">φ(z) ≈ e<sup>z</sup></span> is the
+<p>The threshold factor (radius of absolute monotonicity) <span class="m"><i>R</i>(φ)</span> of a rational approximation <span class="m">φ(<i>z</i>) ≈ <i>e</i><sup><i>z</i></sup></span> is the
 largest step-size multiplier for which a one-step method with stability function <span class="m">φ</span> preserves positivity, contractivity
 and monotonicity on linear autonomous problems; it bounds the strong-stability-preserving (SSP) coefficient of every Runge–Kutta
-method with that stability function. For polynomials of degree <span class="m">s ≥ 2</span> the order-two optimum is <span class="m">s − 1</span>. For rational functions
-of type <span class="m">(s,s)</span> the conjectured optimum <span class="m">2s</span> was disproved, but the true growth remained open. This paper shows that the
-optimum grows <strong>quadratically</strong> in <span class="m">s</span> and identifies the sharp constants.</p>
+method with that stability function. For polynomials of degree <span class="m"><i>s</i> ≥ 2</span> the order-two optimum is <span class="m"><i>s</i> − 1</span>. For rational functions
+of type <span class="m">(<i>s</i>,<i>s</i>)</span> the conjectured optimum <span class="m">2<i>s</i></span> was disproved, but the true growth remained open. This paper shows that the
+optimum grows <strong>quadratically</strong> in <span class="m"><i>s</i></span> and identifies the sharp constants.</p>
 </section>
 
 <section id="notation">
 <h2>Notation</h2>
-<p>All threshold-factor optima are over real rational functions <span class="m">φ</span> of type <span class="m">(s,s)</span>, that is, with numerator and denominator of degree at
-most <span class="m">s</span>, and of order <span class="m">p</span>, that is, <span class="m">φ(z) − e<sup>z</sup> = O(z<sup>p+1</sup>)</span>. Cancellation is allowed, and every supremum includes zero.</p>
+<p>All threshold-factor optima are over real rational functions <span class="m">φ</span> of type <span class="m">(<i>s</i>,<i>s</i>)</span>, that is, with numerator and denominator of degree at
+most <span class="m"><i>s</i></span>, and of order <span class="m"><i>p</i></span>, that is, <span class="m">φ(<i>z</i>) − <i>e</i><sup><i>z</i></sup> = <i>O</i>(<i>z</i><sup><i>p</i>+1</sup>)</span>. Cancellation is allowed, and every supremum includes zero.</p>
 <div class="scroll" tabindex="0">
 <table class="data">
 <thead>
@@ -182,40 +182,40 @@ most <span class="m">s</span>, and of order <span class="m">p</span>, that is, <
 </thead>
 <tbody>
 <tr>
-<td><span class="m">B<sub>s,p</sub></span></td>
-<td>supremum of <span class="m">R(φ)</span> with one repeated real pole: <span class="m">φ(z) = P(z)/(1 − z/b)<sup>s</sup></span> with <span class="m">b &gt; 0</span></td>
+<td><span class="m"><i>B</i><sub><i>s</i>,<i>p</i></sub></span></td>
+<td>supremum of <span class="m"><i>R</i>(φ)</span> with one repeated real pole: <span class="m">φ(<i>z</i>) = <i>P</i>(<i>z</i>)/(1 − <i>z</i>/<i>b</i>)<sup><i>s</i></sup></span> with <span class="m"><i>b</i> &gt; 0</span></td>
 </tr>
 <tr>
-<td><span class="m">D<sub>s,p</sub></span></td>
-<td>supremum of <span class="m">R(φ)</span> with real poles only</td>
+<td><span class="m"><i>D</i><sub><i>s</i>,<i>p</i></sub></span></td>
+<td>supremum of <span class="m"><i>R</i>(φ)</span> with real poles only</td>
 </tr>
 <tr>
-<td><span class="m">A<sub>s,p</sub></span></td>
-<td>supremum of <span class="m">R(φ)</span> with no restriction on the poles</td>
+<td><span class="m"><i>A</i><sub><i>s</i>,<i>p</i></sub></span></td>
+<td>supremum of <span class="m"><i>R</i>(φ)</span> with no restriction on the poles</td>
 </tr>
 <tr>
-<td><span class="m">B<sub>s</sub></span>, <span class="m">D<sub>s</sub></span>, <span class="m">A<sub>s</sub></span></td>
-<td>the same at order two, <span class="m">p = 2</span></td>
+<td><span class="m"><i>B</i><sub><i>s</i></sub></span>, <span class="m"><i>D</i><sub><i>s</i></sub></span>, <span class="m"><i>A</i><sub><i>s</i></sub></span></td>
+<td>the same at order two, <span class="m"><i>p</i> = 2</span></td>
 </tr>
 <tr>
-<td><span class="m">v<sub>s</sub></span></td>
-<td>smallest squared coefficient of variation of a probability density <span class="m">e<sup>−λx</sup>Q(x)</span> on <span class="m">(0, ∞)</span> with <span class="m">λ &gt; 0</span> and <span class="m">deg Q ≤ s − 1</span></td>
+<td><span class="m"><i>v</i><sub><i>s</i></sub></span></td>
+<td>smallest squared coefficient of variation of a probability density <span class="m"><i>e</i><sup>−λ<i>x</i></sup><i>Q</i>(<i>x</i>)</span> on <span class="m">(0, ∞)</span> with <span class="m">λ &gt; 0</span> and <span class="m">deg <i>Q</i> ≤ <i>s</i> − 1</span></td>
 </tr>
 <tr>
-<td><span class="m">γ<sup>*</sup><sub>2k</sub></span></td>
-<td>least <span class="m">V &gt; 0</span> for which a probability law with characteristic function supported in <span class="m">[−π, π]</span> matches the moments of <span class="m">N(0, V)</span> through degree <span class="m">2k−1</span> and has <span class="m">2k</span>-th moment at most that of <span class="m">N(0, V)</span></td>
+<td><span class="m">γ<sup>*</sup><sub>2<i>k</i></sub></span></td>
+<td>least <span class="m"><i>V</i> &gt; 0</span> for which a probability law with characteristic function supported in <span class="m">[−π, π]</span> matches the moments of <span class="m"><i>N</i>(0, <i>V</i>)</span> through degree <span class="m">2<i>k</i>−1</span> and has <span class="m">2<i>k</i></span>-th moment at most that of <span class="m"><i>N</i>(0, <i>V</i>)</span></td>
 </tr>
 <tr>
-<td><span class="m">L<sub>k</sub></span></td>
-<td>lower bound for <span class="m">γ<sup>*</sup><sub>2k</sub></span> from polynomials that are nonnegative on a lattice (Section 1 of the paper)</td>
+<td><span class="m"><i>L</i><sub><i>k</i></sub></span></td>
+<td>lower bound for <span class="m">γ<sup>*</sup><sub>2<i>k</i></sub></span> from polynomials that are nonnegative on a lattice (Section 1 of the paper)</td>
 </tr>
 <tr>
-<td><span class="m">χ<sub>X</sub></span>, <span class="m">σ</span></td>
-<td>characteristic function and standard deviation of a real random variable <span class="m">X</span></td>
+<td><span class="m">χ<sub><i>X</i></sub></span>, <span class="m">σ</span></td>
+<td>characteristic function and standard deviation of a real random variable <span class="m"><i>X</i></span></td>
 </tr>
 <tr>
-<td><span class="m">v<sub>N</sub><sup>ME</sup></span></td>
-<td>infimum of the squared coefficient of variation over matrix-exponential laws of order at most <span class="m">N</span></td>
+<td><span class="m"><i>v</i><sub><i>N</i></sub><sup>ME</sup></span></td>
+<td>infimum of the squared coefficient of variation over matrix-exponential laws of order at most <span class="m"><i>N</i></span></td>
 </tr>
 </tbody>
 </table>
@@ -229,16 +229,16 @@ arithmetic or Lean kernel checking; <strong>[numerical]</strong> numerical appro
 <table class="findings">
 <thead><tr><th scope="col">Status</th><th scope="col">Result</th></tr></thead>
 <tbody>
-<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span></td><td>Order two: <span class="m">(1+√(1−v<sub>s</sub>))/(2v<sub>s</sub>) ≤ B<sub>s</sub> ≤ 2/v<sub>s</sub></span>, and <span class="m">B<sub>s</sub>/s<sup>2</sup> → 1/π<sup>2</sup></span> for one repeated real pole <span class="where"><a href="threshold-factors.pdf#page=2">Thms A, B</a></span></td></tr>
-<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span></td><td>Every order <span class="m">p ∈ {2k, 2k+1}</span>: <span class="m">lim B<sub>s,p</sub>/s<sup>2</sup> = lim D<sub>s,p</sub>/s<sup>2</sup> = 1/(π<sup>2</sup>γ<sup>*</sup><sub>2k</sub>)</span> for real poles <span class="where"><a href="threshold-factors.pdf#page=2">Thm E</a></span></td></tr>
-<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark computer" aria-hidden="true"></span>Computer-assisted for <span class="m">k ≤ 1100</span></span></td><td>Complex poles: <span class="m">lim A<sub>s</sub>/s<sup>2</sup> = 1</span> at order two; at higher orders the lattice bound <span class="m">L<sub>k</sub> = γ<sup>*</sup><sub>2k</sub></span> is certified for <span class="m">k ≤ 1100</span> <span class="where"><a href="threshold-factors.pdf#page=2">Thms C, E</a></span></td></tr>
-<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark computer" aria-hidden="true"></span>Computer-assisted for <span class="m">5 ≤ k ≤ 400</span> and for the limit</span></td><td>Complex poles, orders <span class="m">2k</span> and <span class="m">2k+1</span>: <span class="m">1/γ<sup>*</sup><sub>2k</sub> ≤ lim inf A<sub>s,p</sub>/s<sup>2</sup> ≤ lim sup A<sub>s,p</sub>/s<sup>2</sup> ≤ 1/L<sub>k</sub></span>, so the limit is <span class="m">1/γ<sup>*</sup><sub>2k</sub></span> through order 2201 <span class="where"><a href="threshold-factors.pdf#page=2">Thm E</a></span></td></tr>
-<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark computer" aria-hidden="true"></span>Digits certified by computer</span></td><td><span class="m">γ<sup>*</sup><sub>2k</sub> = v<sub>0</sub>k − ℓ log k + O(1)</span> with <span class="m">v<sub>0</sub> = 0.73122823726003406647…</span> and <span class="m">ℓ = 0.07945589727279712997…</span> <span class="where"><a href="threshold-factors.pdf#page=15">Sec. 12.2</a></span></td></tr>
-<tr><td class="st"><span class="s"><span class="mark computer" aria-hidden="true"></span>Computer-assisted</span></td><td>The consecutive lattice formula for <span class="m">γ<sup>*</sup><sub>2k</sub></span> is exact for <span class="m">k ≤ 117</span> and fails at <span class="m">k = 118</span> <span class="where"><a href="threshold-factors.pdf#page=2">Thm E</a>, <a href="threshold-factors.pdf#page=9">Sec. 9</a></span></td></tr>
-<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark computer" aria-hidden="true"></span>Computer-assisted</span></td><td><span class="m">D<sub>s</sub> = B<sub>s</sub></span> for every <span class="m">s</span>; exact optima <span class="m">B<sub>s</sub></span> for <span class="m">6 ≤ s ≤ 70</span>, e.g. <span class="m">B<sub>7</sub> = 15</span> <span class="where"><a href="threshold-factors.pdf#page=3">Thm G</a>, <a href="threshold-factors.pdf#page=27">App. C</a></span></td></tr>
-<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark lean" aria-hidden="true"></span>Inequality verified in Lean 4</span></td><td>Sharp measure bound <span class="m">|{t &gt; 0 : χ<sub>X</sub>(t) ≠ 0}| ≥ π/σ</span> for the characteristic function of every real random variable <span class="m">X</span> with finite standard deviation <span class="m">σ &gt; 0</span> <span class="where"><a href="threshold-factors.pdf#page=3">Thm F</a></span></td></tr>
-<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark lean" aria-hidden="true"></span>Limit verified in Lean 4, in a rational Laplace transform formulation</span></td><td>Matrix-exponential laws of order at most <span class="m">N</span>: <span class="m">N<sup>2</sup>v<sub>N</sub><sup>ME</sup> → 1</span> <span class="where"><a href="threshold-factors.pdf#page=3">Cor. 1.1</a>, <a href="threshold-factors.pdf#page=38">App. G</a></span></td></tr>
-<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark computer" aria-hidden="true"></span>Some smaller <span class="m">N</span> computer-assisted</span></td><td>Explicit two-sided bounds for finite <span class="m">N</span>, e.g. <span class="m">0.98670 ≤ N<sup>2</sup>v<sub>N</sub><sup>ME</sup> ≤ 1.04286</span> at <span class="m">N = 10<sup>6</sup></span> <span class="where"><a href="threshold-factors.pdf#page=20">Sec. 14</a></span></td></tr>
+<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span></td><td>Order two: <span class="m">(1+√(1−<i>v</i><sub><i>s</i></sub>))/(2<i>v</i><sub><i>s</i></sub>) ≤ <i>B</i><sub><i>s</i></sub> ≤ 2/<i>v</i><sub><i>s</i></sub></span>, and <span class="m"><i>B</i><sub><i>s</i></sub>/<i>s</i><sup>2</sup> → 1/π<sup>2</sup></span> for one repeated real pole <span class="where"><a href="threshold-factors.pdf#page=2">Thms A, B</a></span></td></tr>
+<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span></td><td>Every order <span class="m"><i>p</i> ∈ {2<i>k</i>, 2<i>k</i>+1}</span>: <span class="m">lim <i>B</i><sub><i>s</i>,<i>p</i></sub>/<i>s</i><sup>2</sup> = lim <i>D</i><sub><i>s</i>,<i>p</i></sub>/<i>s</i><sup>2</sup> = 1/(π<sup>2</sup>γ<sup>*</sup><sub>2<i>k</i></sub>)</span> for real poles <span class="where"><a href="threshold-factors.pdf#page=2">Thm E</a></span></td></tr>
+<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark computer" aria-hidden="true"></span>Computer-assisted for <span class="m"><i>k</i> ≤ 1100</span></span></td><td>Complex poles: <span class="m">lim <i>A</i><sub><i>s</i></sub>/<i>s</i><sup>2</sup> = 1</span> at order two; at higher orders the lattice bound <span class="m"><i>L</i><sub><i>k</i></sub> = γ<sup>*</sup><sub>2<i>k</i></sub></span> is certified for <span class="m"><i>k</i> ≤ 1100</span> <span class="where"><a href="threshold-factors.pdf#page=2">Thms C, E</a></span></td></tr>
+<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark computer" aria-hidden="true"></span>Computer-assisted for <span class="m">5 ≤ <i>k</i> ≤ 400</span> and for the limit</span></td><td>Complex poles, orders <span class="m">2<i>k</i></span> and <span class="m">2<i>k</i>+1</span>: <span class="m">1/γ<sup>*</sup><sub>2<i>k</i></sub> ≤ lim inf <i>A</i><sub><i>s</i>,<i>p</i></sub>/<i>s</i><sup>2</sup> ≤ lim sup <i>A</i><sub><i>s</i>,<i>p</i></sub>/<i>s</i><sup>2</sup> ≤ 1/<i>L</i><sub><i>k</i></sub></span>, so the limit is <span class="m">1/γ<sup>*</sup><sub>2<i>k</i></sub></span> through order 2201 <span class="where"><a href="threshold-factors.pdf#page=2">Thm E</a></span></td></tr>
+<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark computer" aria-hidden="true"></span>Digits certified by computer</span></td><td><span class="m">γ<sup>*</sup><sub>2<i>k</i></sub> = <i>v</i><sub>0</sub><i>k</i> − ℓ log <i>k</i> + <i>O</i>(1)</span> with <span class="m"><i>v</i><sub>0</sub> = 0.73122823726003406647…</span> and <span class="m">ℓ = 0.07945589727279712997…</span> <span class="where"><a href="threshold-factors.pdf#page=15">Sec. 12.2</a></span></td></tr>
+<tr><td class="st"><span class="s"><span class="mark computer" aria-hidden="true"></span>Computer-assisted</span></td><td>The consecutive lattice formula for <span class="m">γ<sup>*</sup><sub>2<i>k</i></sub></span> is exact for <span class="m"><i>k</i> ≤ 117</span> and fails at <span class="m"><i>k</i> = 118</span> <span class="where"><a href="threshold-factors.pdf#page=2">Thm E</a>, <a href="threshold-factors.pdf#page=9">Sec. 9</a></span></td></tr>
+<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark computer" aria-hidden="true"></span>Computer-assisted</span></td><td><span class="m"><i>D</i><sub><i>s</i></sub> = <i>B</i><sub><i>s</i></sub></span> for every <span class="m"><i>s</i></span>; exact optima <span class="m"><i>B</i><sub><i>s</i></sub></span> for <span class="m">6 ≤ <i>s</i> ≤ 70</span>, e.g. <span class="m"><i>B</i><sub>7</sub> = 15</span> <span class="where"><a href="threshold-factors.pdf#page=3">Thm G</a>, <a href="threshold-factors.pdf#page=27">App. C</a></span></td></tr>
+<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark lean" aria-hidden="true"></span>Inequality verified in Lean 4</span></td><td>Sharp measure bound <span class="m">|{<i>t</i> &gt; 0 : χ<sub><i>X</i></sub>(<i>t</i>) ≠ 0}| ≥ π/σ</span> for the characteristic function of every real random variable <span class="m"><i>X</i></span> with finite standard deviation <span class="m">σ &gt; 0</span> <span class="where"><a href="threshold-factors.pdf#page=3">Thm F</a></span></td></tr>
+<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark lean" aria-hidden="true"></span>Limit verified in Lean 4, in a rational Laplace transform formulation</span></td><td>Matrix-exponential laws of order at most <span class="m"><i>N</i></span>: <span class="m"><i>N</i><sup>2</sup><i>v</i><sub><i>N</i></sub><sup>ME</sup> → 1</span> <span class="where"><a href="threshold-factors.pdf#page=3">Cor. 1.1</a>, <a href="threshold-factors.pdf#page=38">App. G</a></span></td></tr>
+<tr><td class="st"><span class="s"><span class="mark proven" aria-hidden="true"></span>Proven</span><span class="s"><span class="mark computer" aria-hidden="true"></span>Some smaller <span class="m"><i>N</i></span> computer-assisted</span></td><td>Explicit two-sided bounds for finite <span class="m"><i>N</i></span>, e.g. <span class="m">0.98670 ≤ <i>N</i><sup>2</sup><i>v</i><sub><i>N</i></sub><sup>ME</sup> ≤ 1.04286</span> at <span class="m"><i>N</i> = 10<sup>6</sup></span> <span class="where"><a href="threshold-factors.pdf#page=20">Sec. 14</a></span></td></tr>
 </tbody>
 </table>
 <figure>
@@ -339,8 +339,8 @@ arithmetic or Lean kernel checking; <strong>[numerical]</strong> numerical appro
 <text x="541" y="277.1" class="key">2s earlier conjecture</text><text x="541" y="293.1">140 at s = 70</text>
 </svg>
 </div>
-<figcaption>Optimal threshold factor <span class="m">B<sub>s</sub></span> at order two for degrees 1 to 70, with the leading term <span class="m">s<sup>2</sup>/π<sup>2</sup></span> and the value <span class="m">2s</span>
-conjectured earlier. The optima for <span class="m">6 ≤ s ≤ 70</span> are computer-assisted (<a href="threshold-factors.pdf#page=27">App. C</a>); <span class="m">B<sub>s</sub> = 2s</span> for <span class="m">s ≤ 5</span>.</figcaption>
+<figcaption>Optimal threshold factor <span class="m"><i>B</i><sub><i>s</i></sub></span> at order two for degrees 1 to 70, with the leading term <span class="m"><i>s</i><sup>2</sup>/π<sup>2</sup></span> and the value <span class="m">2<i>s</i></span>
+conjectured earlier. The optima for <span class="m">6 ≤ <i>s</i> ≤ 70</span> are computer-assisted (<a href="threshold-factors.pdf#page=27">App. C</a>); <span class="m"><i>B</i><sub><i>s</i></sub> = 2<i>s</i></span> for <span class="m"><i>s</i> ≤ 5</span>.</figcaption>
 </figure>
 <details>
 <summary>All 70 values</summary>
@@ -425,10 +425,10 @@ conjectured earlier. The optima for <span class="m">6 ≤ s ≤ 70</span> are co
 <table class="data wide">
 <thead>
 <tr>
-<th>Order <span class="m">p</span></th>
-<th><span class="m">γ<sup>*</sup><sub>2k</sub></span></th>
-<th>Real poles: <span class="m">lim B<sub>s,p</sub>/s<sup>2</sup> = 1/(π<sup>2</sup>γ<sup>*</sup><sub>2k</sub>)</span></th>
-<th>All poles: <span class="m">lim A<sub>s,p</sub>/s<sup>2</sup> = 1/γ<sup>*</sup><sub>2k</sub></span></th>
+<th>Order <span class="m"><i>p</i></span></th>
+<th><span class="m">γ<sup>*</sup><sub>2<i>k</i></sub></span></th>
+<th>Real poles: <span class="m">lim <i>B</i><sub><i>s</i>,<i>p</i></sub>/<i>s</i><sup>2</sup> = 1/(π<sup>2</sup>γ<sup>*</sup><sub>2<i>k</i></sub>)</span></th>
+<th>All poles: <span class="m">lim <i>A</i><sub><i>s</i>,<i>p</i></sub>/<i>s</i><sup>2</sup> = 1/γ<sup>*</sup><sub>2<i>k</i></sub></span></th>
 </tr>
 </thead>
 <tbody>
@@ -477,30 +477,30 @@ conjectured earlier. The optima for <span class="m">6 ≤ s ≤ 70</span> are co
 <section id="methods-in-brief">
 <h2>Methods</h2>
 <ul>
-<li><strong>Integer laws.</strong> <span class="m">φ</span> is absolutely monotonic on <span class="m">[−r, 0]</span> with order <span class="m">p</span> exactly when <span class="m">φ(r(w − 1))</span> is the probability
-generating function of an integer law whose factorial moments equal <span class="m">r<sup>j</sup></span> for <span class="m">j ≤ p</span>; the threshold factor becomes a
+<li><strong>Integer laws.</strong> <span class="m">φ</span> is absolutely monotonic on <span class="m">[−<i>r</i>, 0]</span> with order <span class="m"><i>p</i></span> exactly when <span class="m">φ(<i>r</i>(<i>w</i> − 1))</span> is the probability
+generating function of an integer law whose factorial moments equal <span class="m"><i>r</i><sup><i>j</i></sup></span> for <span class="m"><i>j</i> ≤ <i>p</i></span>; the threshold factor becomes a
 moment-matching problem for such laws.</li>
 <li><strong>Fourier cutoff and lattice tests.</strong> Rescaling turns the problem into Gaussian moment matching by laws whose
-characteristic function is supported in <span class="m">[−π, π]</span>. Lattice-polynomial tests bound its optimum <span class="m">γ<sup>*</sup><sub>2k</sub></span> from
-below and matching laws bound it from above; the two bounds agree for <span class="m">k ≤ 1100</span> [computer-assisted].</li>
-<li><strong>Nonzero frequencies.</strong> A sharp lower bound on the measure of <span class="m">{t &gt; 0 : χ<sub>X</sub>(t) ≠ 0}</span> controls complex poles and gives
+characteristic function is supported in <span class="m">[−π, π]</span>. Lattice-polynomial tests bound its optimum <span class="m">γ<sup>*</sup><sub>2<i>k</i></sub></span> from
+below and matching laws bound it from above; the two bounds agree for <span class="m"><i>k</i> ≤ 1100</span> [computer-assisted].</li>
+<li><strong>Nonzero frequencies.</strong> A sharp lower bound on the measure of <span class="m">{<i>t</i> &gt; 0 : χ<sub><i>X</i></sub>(<i>t</i>) ≠ 0}</span> controls complex poles and gives
 the matrix-exponential limit.</li>
 <li><strong>Equilibrium asymptotics.</strong> A constrained logarithmic-energy problem (an elliptic balance equation) gives the growth of
-<span class="m">γ<sup>*</sup><sub>2k</sub></span>, including the <span class="m">log k</span> term.</li>
-<li><strong>Exact certification.</strong> Active-set moment equations, minimal polynomials and exterior exclusion certify <span class="m">B<sub>s</sub></span> for
-<span class="m">6 ≤ s ≤ 70</span>.</li>
+<span class="m">γ<sup>*</sup><sub>2<i>k</i></sub></span>, including the <span class="m">log <i>k</i></span> term.</li>
+<li><strong>Exact certification.</strong> Active-set moment equations, minimal polynomials and exterior exclusion certify <span class="m"><i>B</i><sub><i>s</i></sub></span> for
+<span class="m">6 ≤ <i>s</i> ≤ 70</span>.</li>
 </ul>
 </section>
 
 <section id="open-questions">
 <h2>Open questions</h2>
 <ul>
-<li>A uniform upper bound <span class="m">B<sub>s</sub> ≤ s<sup>2</sup>/π<sup>2</sup> + Cs</span> for one repeated pole [conjecture] (<a href="threshold-factors.pdf#page=22">Sec. 15</a>).</li>
-<li><span class="m">L<sub>k</sub> = γ<sup>*</sup><sub>2k</sub></span> for every <span class="m">k</span> [conjecture] (<a href="threshold-factors.pdf#page=9">Sec. 9</a>), which would give the limit <span class="m">1/γ<sup>*</sup><sub>2k</sub></span> for complex
-poles at every order. Equality is certified for <span class="m">k ≤ 1100</span> [computer-assisted] (<a href="threshold-factors.pdf#page=2">Thm E</a>, <a href="threshold-factors.pdf#page=31">App. D</a>).</li>
-<li><span class="m">N<sup>2</sup>v<sub>N</sub><sup>ME</sup> ≥ 1</span> for every <span class="m">N</span> [conjecture] (<a href="threshold-factors.pdf#page=20">Sec. 14</a>).</li>
-<li>The bounded term of <span class="m">γ<sup>*</sup><sub>2k</sub></span>: with <span class="m">r<sub>k</sub> = γ<sup>*</sup><sub>2k</sub> − v<sub>0</sub>k + ℓ log k</span>, the centered parity difference
-<span class="m">r<sub>2m+1</sub> − ½(r<sub>2m</sub> + r<sub>2m+2</sub>)</span> tends to <span class="m">2ℓ g<sub>E</sub>(iy<sub>0</sub>, 0) = 0.39567055743508544…</span>, where <span class="m">g<sub>E</sub></span> is the Green function
+<li>A uniform upper bound <span class="m"><i>B</i><sub><i>s</i></sub> ≤ <i>s</i><sup>2</sup>/π<sup>2</sup> + <i>Cs</i></span> for one repeated pole [conjecture] (<a href="threshold-factors.pdf#page=22">Sec. 15</a>).</li>
+<li><span class="m"><i>L</i><sub><i>k</i></sub> = γ<sup>*</sup><sub>2<i>k</i></sub></span> for every <span class="m"><i>k</i></span> [conjecture] (<a href="threshold-factors.pdf#page=9">Sec. 9</a>), which would give the limit <span class="m">1/γ<sup>*</sup><sub>2<i>k</i></sub></span> for complex
+poles at every order. Equality is certified for <span class="m"><i>k</i> ≤ 1100</span> [computer-assisted] (<a href="threshold-factors.pdf#page=2">Thm E</a>, <a href="threshold-factors.pdf#page=31">App. D</a>).</li>
+<li><span class="m"><i>N</i><sup>2</sup><i>v</i><sub><i>N</i></sub><sup>ME</sup> ≥ 1</span> for every <span class="m"><i>N</i></span> [conjecture] (<a href="threshold-factors.pdf#page=20">Sec. 14</a>).</li>
+<li>The bounded term of <span class="m">γ<sup>*</sup><sub>2<i>k</i></sub></span>: with <span class="m"><i>r</i><sub><i>k</i></sub> = γ<sup>*</sup><sub>2<i>k</i></sub> − <i>v</i><sub>0</sub><i>k</i> + ℓ log <i>k</i></span>, the centered parity difference
+<span class="m"><i>r</i><sub>2<i>m</i>+1</sub> − ½(<i>r</i><sub>2<i>m</i></sub> + <i>r</i><sub>2<i>m</i>+2</sub>)</span> tends to <span class="m">2ℓ <i>g</i><sub><i>E</i></sub>(<i>iy</i><sub>0</sub>, 0) = 0.39567055743508544…</span>, where <span class="m"><i>g</i><sub><i>E</i></sub></span> is the Green function
 defined in <a href="threshold-factors.pdf#page=18">Sec. 12.3</a> [conjecture].</li>
 </ul>
 </section>
@@ -511,12 +511,12 @@ defined in <a href="threshold-factors.pdf#page=18">Sec. 12.3</a> [conjecture].</
 <li>J. F. B. M. Kraaijevanger (1986) determined the optimal threshold factors of polynomials
 (<a href="https://doi.org/10.1007/BF01389477">doi:10.1007/BF01389477</a>).</li>
 <li>J. A. van de Griend and J. F. B. M. Kraaijevanger (1986) studied rational functions and conjectured an order-two optimum
-that equals <span class="m">2s</span> for type <span class="m">(s,s)</span> (<a href="https://doi.org/10.1007/BF01389539">doi:10.1007/BF01389539</a>).</li>
-<li>L. Lóczi and D. I. Ketcheson (2014) found a counterexample of type <span class="m">(3,3)</span> and conjectured the value <span class="m">2s</span> for one
+that equals <span class="m">2<i>s</i></span> for type <span class="m">(<i>s</i>,<i>s</i>)</span> (<a href="https://doi.org/10.1007/BF01389539">doi:10.1007/BF01389539</a>).</li>
+<li>L. Lóczi and D. I. Ketcheson (2014) found a counterexample of type <span class="m">(3,3)</span> and conjectured the value <span class="m">2<i>s</i></span> for one
 repeated pole (<a href="https://doi.org/10.1112/S1461157013000326">doi:10.1112/S1461157013000326</a>).</li>
-<li>R. Ait-Haddou (2026) constructed larger radii with one repeated pole for every <span class="m">s ≥ 6</span> and stated that the sharp asymptotic
+<li>R. Ait-Haddou (2026) constructed larger radii with one repeated pole for every <span class="m"><i>s</i> ≥ 6</span> and stated that the sharp asymptotic
 growth remained to be determined (<a href="https://arxiv.org/abs/2611.06941">arXiv:2611.06941</a>).</li>
-<li>M. L. Battagliola and O. Peralta (2026) determined <span class="m">v<sub>s</sub></span>, the real-spectrum optimum used in Theorem A
+<li>M. L. Battagliola and O. Peralta (2026) determined <span class="m"><i>v</i><sub><i>s</i></sub></span>, the real-spectrum optimum used in Theorem A
 (<a href="https://arxiv.org/abs/2608.29143">arXiv:2608.29143</a>), and proved the sharp harmonic upper limit for matrix-exponential laws
 (<a href="https://arxiv.org/abs/2609.14612">arXiv:2609.14612</a>).</li>
 </ul>
