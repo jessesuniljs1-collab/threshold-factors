@@ -1,6 +1,6 @@
 # Threshold factors of rational approximations to the exponential grow quadratically
 
-**Jesse Sunil** · Independent researcher · [ORCID 0009-0004-9419-5159](https://orcid.org/0009-0004-9419-5159)
+**Jesse Sunil** · Independent researcher · [ORCID 0009-0004-9419-5159](https://orcid.org/0009-0004-9419-5159) · [Research homepage](https://jessesuniljs1-collab.github.io/)
 
 Preprint, version 1, 14 December 2026. Not peer reviewed.
 
